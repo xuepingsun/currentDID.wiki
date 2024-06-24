@@ -14,4 +14,5 @@ Welcome to the currentDID wiki!
 - https://github.com/Daniel-Pailanir/sdid
 - https://github.com/borusyak/did_imputation (example of 5 estimators)
 - https://friosavila.github.io/playingwithstata/raw_articles/drdid_stata.html
+- https://friosavila.github.io/app_metrics/app_metrics8.html
 
